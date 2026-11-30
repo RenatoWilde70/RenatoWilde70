@@ -2,7 +2,9 @@
 
 
 <p align="left">
-  <img src="./video-github.gif" width="200">
+  <img width="200" height="200" alt="video-github-ezgif com-optimize" src="https://github.com/user-attachments/assets/d5c1d011-b2db-41d5-8475-681c3fb88423" />
+
+  <a href="https://git.io/typing-svg"><img src="https://readme-typing-svg.herokuapp.com?font=East+Sea+Dokdo&size=25&pause=1000&color=AD15F7&width=435&lines=The+wizard+knowledge%2C+U+know!" alt="Typing SVG" /></a>
 </p>
 
 ## Sobre mim:
@@ -41,7 +43,7 @@
 - **Cofre seguro não funcional(CRUD):**
 https://github.com/tarcizoneto/cofreseguro-g2
 - Projeto de Poste inteligente(LumixVia)
-  
+  https://sites.google.com/cesar.school/projetogrupoo2/home
  
   
   
