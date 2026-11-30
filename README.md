@@ -14,6 +14,9 @@
 
 ## Interesses Profissionais:
 - Programação
+- Computação em Nuvem
+- Bash e Linux
+- Virtualização
 - Cybersegurança
 - Pentest
 - Hacking Ético
