@@ -47,6 +47,8 @@
 https://github.com/tarcizoneto/cofreseguro-g2
 - Projeto de Poste inteligente(LumixVia)
   https://sites.google.com/cesar.school/projetogrupoo2/home
+- Pequena demo do meu jogo:
+  https://andre-allysson.itch.io/layers-of-me
  
   
   
