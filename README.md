@@ -53,7 +53,7 @@ https://github.com/tarcizoneto/cofreseguro-g2
  ## Meus Links:
  Linkedin: - https://www.linkedin.com/in/rennan-luiz-do-amaral-052167431/
  
- Meu site: - file:///C:/Users/renna/OneDrive/%C3%81rea%20de%20Trabalho/Portf%C3%B3lio/index.html
+ Meu site: - https://renatowilde70.github.io/portfolio-ic/
   
   
   
