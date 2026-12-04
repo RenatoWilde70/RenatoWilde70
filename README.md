@@ -50,7 +50,10 @@ https://github.com/tarcizoneto/cofreseguro-g2
   https://sites.google.com/cesar.school/projetogrupoo2/home
 - Pequena demo do meu jogo:
   https://andre-allysson.itch.io/layers-of-me
+ ## Meus Links:
+ Linkedin: - https://www.linkedin.com/in/rennan-luiz-do-amaral-052167431/
  
+ Meu site: - file:///C:/Users/renna/OneDrive/%C3%81rea%20de%20Trabalho/Portf%C3%B3lio/index.html
   
   
   
